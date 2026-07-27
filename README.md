@@ -30,6 +30,6 @@ I'm currently learning DevOps and AWS by building projects and exploring cloud t
 
 ## Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/charang7899
+- LinkedIn: (Charan G) https://www.linkedin.com/in/charang7899
 
 Thanks for visiting my profile!
